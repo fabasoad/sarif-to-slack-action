@@ -26,7 +26,6 @@
     "url": "https://github.com/fabasoad/sarif-to-slack-action/issues"
   },
   "homepage": "https://github.com/fabasoad/sarif-to-slack-action#readme",
-  "packageManager": "pnpm@12.23.0",
   "dependencies": {
     "@actions/core": "~3.0.1",
     "@fabasoad/sarif-to-slack": "~1.4.2"
@@ -38,5 +37,6 @@
     "esbuild": "~0.28.2",
     "typescript": "~7.1.2",
     "vitest": "~5.1.2"
-  }
+  },
+  "packageManager": "pnpm@12.31.0"
 }
